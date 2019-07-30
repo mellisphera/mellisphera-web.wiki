@@ -9,10 +9,7 @@ While saving the bees is too big a mission for us, we believe however, that we c
 Mellisphera offers the community a foundation to build an amazing user experience for beekeepers and citizen scientists.
 We are welcoming people sharing this vision and willing to contribute to this adventure.
 
-## how to link with us
-send us an email info@mellisphera.com
-
-## project roadmap
+## Project roadmap
 
 MelliHealth v2.0
 - planned for september 2019
@@ -26,5 +23,6 @@ MelliHealth v1.0
 - our first prototype
 - setting up the foundation with hive sensor statistics, beekeeper notes and flower database
 
-
+## How to link with us
+send us an email info@mellisphera.com
 
